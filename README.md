@@ -1,5 +1,8 @@
 # i2i-AcademyComputerVision-1
 
+video link:
+https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=72a4bda3-9daa-44ef-a56b-b47a01211171&start=0
+
 -By utilizing mediapipe, made a program detect the hand in the frame and extract its specific coordinate points (landmarks/joints)
 
 -Created a logic to determine if each finger is open or closed.
